@@ -1,6 +1,6 @@
 # My-Code-SMN
 Projects made by S. Masooma N. YAM
-
+Mini_Alexa.ipynb
 MINI ALEXA INTERNMO PROJECT - VIRTUAL AI ASSISTANT :
 
 INSTRUCTIONS AND COMMAND LIST :
